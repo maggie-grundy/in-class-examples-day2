@@ -1,9 +1,10 @@
 import chalk from 'chalk';
 import boxen from 'boxen';
 import { sayHello } from "./sayHello.js";
+import { secondFunction } from "./secondFunction.js";
 
 const hello = sayHello();
-
+const second = secondFunction();
 
 function multiColor(text){
     let result = "";
@@ -20,4 +21,5 @@ function multiColor(text){
 
 
 multiColor(hello);
+multiColor(second);
 
